@@ -38,15 +38,15 @@ def build(eps):
     xml = f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Hemispheres</title>
+    <title>The Weeks Podcast</title>
     <link>{BASE}/</link>
     <atom:link href="{BASE}/feed.xml" rel="self" type="application/rss+xml"/>
-    <description>A daily two-host news briefing for Christy: one ear on Britain, the other on home.</description>
+    <description>A daily two-host news briefing for Christy, with a word of the day.</description>
     <language>en-gb</language>
     <lastBuildDate>{now}</lastBuildDate>
-    <itunes:author>Hemispheres</itunes:author>
+    <itunes:author>The Weeks Podcast</itunes:author>
     <itunes:image href="{BASE}/cover.jpg"/>
-    <image><url>{BASE}/cover.jpg</url><title>Hemispheres</title><link>{BASE}/</link></image>
+    <image><url>{BASE}/cover.jpg</url><title>The Weeks Podcast</title><link>{BASE}/</link></image>
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
@@ -67,7 +67,7 @@ if __name__ == "__main__":
     eps = load()
     if args.cmd == "add":
         date = args.date or datetime.now(timezone.utc).isoformat()
-        guid = "hemispheres-" + hashlib.sha1((args.title + date).encode()).hexdigest()[:16]
+        guid = "weeks-" + hashlib.sha1((args.title + date).encode()).hexdigest()[:16]
         eps = [e for e in eps if e["title"] != args.title]
         eps.append({"guid": guid, "title": args.title, "date": date, "url": args.url, "description": args.description})
     build(eps)
