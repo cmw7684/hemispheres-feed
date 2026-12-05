@@ -6,20 +6,20 @@
     <atom:link href="https://cmw7684.github.io/hemispheres-feed/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily two-host news briefing for Christy, with a word of the day.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sat, 05 Dec 2026 17:26:48 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 17:39:05 +0000</lastBuildDate>
     <itunes:author>The Weeks Podcast</itunes:author>
-    <itunes:image href="https://cmw7684.github.io/hemispheres-feed/cover.jpg"/>
-    <image><url>https://cmw7684.github.io/hemispheres-feed/cover.jpg</url><title>The Weeks Podcast</title><link>https://cmw7684.github.io/hemispheres-feed/</link></image>
+    <itunes:image href="https://cmw7684.github.io/hemispheres-feed/cover-weeks.jpg"/>
+    <image><url>https://cmw7684.github.io/hemispheres-feed/cover-weeks.jpg</url><title>The Weeks Podcast</title><link>https://cmw7684.github.io/hemispheres-feed/</link></image>
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
-      <title>Hemispheres Weekend - Saturday 5 December</title>
-      <description>Weekend feel-good edition: an Oxford A.I. tool that spots heart attacks years ahead, Namibia beats trachoma, wild kiwi return to Wellington's hills, and measles deaths hit a record low.</description>
-      <itunes:summary>Weekend feel-good edition: an Oxford A.I. tool that spots heart attacks years ahead, Namibia beats trachoma, wild kiwi return to Wellington's hills, and measles deaths hit a record low.</itunes:summary>
-      <pubDate>Sat, 05 Dec 2026 13:12:08 +0000</pubDate>
-      <guid isPermaLink="false">hemispheres-f6daddedc4e71634</guid>
-      <enclosure url="https://files2.heygen.ai/aws_pacific/avatar_tmp/b1c0009dff744405a782fe117f22ccf0/e1b0a771520e45492edd349806afa3ee.mp4?Expires=1797080900&amp;Signature=A6d0GgE7FoT10d-gAR1yy-XtA1g-d1DLjU6Pzv9DYwH2rIXuoNMXWVzfZ-SO5E9xGxSo-A3xciwMQV~khbEKB8wZgsPc7iBvuQGtmI2whEmt8KRAiFbMPGyvEDrLKOZsAXy3QqQPXz7UtifTiRJqSh-kzvQf07Kxw37H8r0P~fkAWWI~~xwTLJO352Ip7Vlu2hqvSrSW-1tXu33IfRHjs0Ay1jzpsFgKVWUsFkQwi7Xov20b88LfoNZciSK4TXQ18O5SZAstwHacRjN~sFBadJw2X8T3FidRTlRv~93~PLwhg2WBmxTCYuuBVvN7ynlEd0IjaQdW4ejlKxH0vCBgig__&amp;Key-Pair-Id=K3H8X2ML80PLF9" length="30000000" type="video/mp4"/>
+      <title>The Weeks Podcast Weekend - Saturday 5 December</title>
+      <description>Weekend feel-good edition: an Oxford A.I. tool that spots heart attacks years ahead, London hits its cycling target four years early, wild kiwi return to Wellington's hills, and measles deaths hit a record low.</description>
+      <itunes:summary>Weekend feel-good edition: an Oxford A.I. tool that spots heart attacks years ahead, London hits its cycling target four years early, wild kiwi return to Wellington's hills, and measles deaths hit a record low.</itunes:summary>
+      <pubDate>Sat, 05 Dec 2026 17:45:00 +0000</pubDate>
+      <guid isPermaLink="false">weeks-bc444602bc77899b</guid>
+      <enclosure url="https://files2.heygen.ai/aws_pacific/avatar_tmp/b1c0009dff744405a782fe117f22ccf0/430905368bf0a1dd131965c7346caf26.mp4?Expires=1797096819&amp;Signature=USdRTVHBsZxO2xrQlENGRmP8aFB31EILXA~cREyizDh3wGONGqFr4yGOLbmVyaj8OeHLVmsMOozbw6xXQoE98TuboG4vPuvgKB1pUuiv-9F4cp0CCg4sDQVWr4rmQMy7RY89JUvU-f1go9aYzzqvjaB4Rltkt1yAndLF~jhXQVJqC9Ugvd7AdvqmQw6n8izNDAls-qxzwsST48GApw7HfHab0801gyuw~nHHXGxqT2GS1obLBfFl~8ldLsLaHkLoNfujpzqAm-vRhPzQVS4UkgAnVUKHh4Q~syy2DyZjNs4v7L-m64hBl-OVrkDH2hRAjRwus8dFQcA0FBiaOYnx9w__&amp;Key-Pair-Id=K3H8X2ML80PLF9" length="30000000" type="video/mp4"/>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>

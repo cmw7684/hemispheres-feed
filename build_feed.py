@@ -45,8 +45,8 @@ def build(eps):
     <language>en-gb</language>
     <lastBuildDate>{now}</lastBuildDate>
     <itunes:author>The Weeks Podcast</itunes:author>
-    <itunes:image href="{BASE}/cover.jpg"/>
-    <image><url>{BASE}/cover.jpg</url><title>The Weeks Podcast</title><link>{BASE}/</link></image>
+    <itunes:image href="{BASE}/cover-weeks.jpg"/>
+    <image><url>{BASE}/cover-weeks.jpg</url><title>The Weeks Podcast</title><link>{BASE}/</link></image>
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
