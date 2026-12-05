@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Hemispheres</title>
+    <link>https://cmw7684.github.io/hemispheres-feed/</link>
+    <atom:link href="https://cmw7684.github.io/hemispheres-feed/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>A daily two-host news briefing for Christy: one ear on Britain, the other on home.</description>
+    <language>en-gb</language>
+    <lastBuildDate>Sat, 05 Dec 2026 12:47:45 +0000</lastBuildDate>
+    <itunes:author>Hemispheres</itunes:author>
+    <itunes:image href="https://cmw7684.github.io/hemispheres-feed/cover.jpg"/>
+    <image><url>https://cmw7684.github.io/hemispheres-feed/cover.jpg</url><title>Hemispheres</title><link>https://cmw7684.github.io/hemispheres-feed/</link></image>
+    <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Hemispheres - Full Test - Saturday 5 December</title>
+      <description>Test edition: Iran and the Strait of Hormuz, the DWP cyber attack, South Africa's coalition stand-off, an Oxford solar breakthrough, Nvidia in Congress, Bitcoin's slide, GTA 6's record launch, and On This Day.</description>
+      <itunes:summary>Test edition: Iran and the Strait of Hormuz, the DWP cyber attack, South Africa's coalition stand-off, an Oxford solar breakthrough, Nvidia in Congress, Bitcoin's slide, GTA 6's record launch, and On This Day.</itunes:summary>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
+      <guid isPermaLink="false">hemispheres-f8970c9e5daf2b79</guid>
+      <enclosure url="https://files2.heygen.ai/aws_pacific/avatar_tmp/b1c0009dff744405a782fe117f22ccf0/bf8910abc6aeb6dcc0a50e0f268781a6.mp4?Expires=1797065813&amp;Signature=GoJL2UY2FaVEJ9wfHbC3RFvRAUWzQ-06-j~nBOp1oH~vITIbmyMD9poTTEOeY1nSWfvy8lE0Dp8Nl6OMbhyiFNibBjb-0j9rn7za3a92Cnxlh7t1Hg3gYmHqkeWkNfJIPaYWjr3mhZHrrcvgRq5tO4f2rMrI2gBWyQg8bcnBlEmuqy4qJkEw94hkQU6iK~uY1b7FUfEQoRKK~ZzYG9phuWW6h44dRXYsRqfpC~s8NMs4vvVw47HlHHrp0oKebbwQnyZo6alxEfrpAKzSsqd3Ze9HIXHgKzv2HO1uVxAU1~3mpPHSxQkbFLOE0EJthbEoAiCcuX8FGjYlKFlhct473g__&amp;Key-Pair-Id=K3H8X2ML80PLF9" length="30000000" type="video/mp4"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+  </channel>
+</rss>
