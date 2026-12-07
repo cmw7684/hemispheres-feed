@@ -6,13 +6,23 @@
     <atom:link href="https://cmw7684.github.io/hemispheres-feed/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily two-host news briefing for Christy, with a word of the day.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 06 Dec 2026 06:38:54 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:45:43 +0000</lastBuildDate>
     <itunes:author>The Weeks Podcast</itunes:author>
     <itunes:image href="https://cmw7684.github.io/hemispheres-feed/cover-weeks.jpg"/>
     <image><url>https://cmw7684.github.io/hemispheres-feed/cover-weeks.jpg</url><title>The Weeks Podcast</title><link>https://cmw7684.github.io/hemispheres-feed/</link></image>
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>The Weeks Podcast - Monday 7 December</title>
+      <description>Friendly fire near Hormuz and the oil shock that never quite ended (deep dive); Eisenkot's bid to replace Netanyahu; the full Man City ruling; NHS corridor care deadline; Bank of England rate debate; the ECB's TIPS-UPI link to India; AI, cryptography and the NSA warning; and a dad who unblocked a drain on his way to the maternity ward. Word of the Day: intractable</description>
+      <itunes:summary>Friendly fire near Hormuz and the oil shock that never quite ended (deep dive); Eisenkot's bid to replace Netanyahu; the full Man City ruling; NHS corridor care deadline; Bank of England rate debate; the ECB's TIPS-UPI link to India; AI, cryptography and the NSA warning; and a dad who unblocked a drain on his way to the maternity ward. Word of the Day: intractable</itunes:summary>
+      <pubDate>Mon, 07 Dec 2026 06:45:43 +0000</pubDate>
+      <guid isPermaLink="false">weeks-691449324d86bfdd</guid>
+      <enclosure url="https://files2.heygen.ai/aws_pacific/avatar_tmp/b1c0009dff744405a782fe117f22ccf0/75807a758e086820f763d8e1e1af2b2f.mp4?Expires=1797230534&amp;Signature=cxyUW9BtqnXzl3biRt2dFnkEAPPRlvfVFA7CLzaOjw5kF78KYKrNKwm47HnYVIQWbJp4tEWOYbcGuSWrJ9FtXPW7~JBPWFgPe2mXQLZQg2yTXfxn8wg6-Y4xtMFYSOhEgJFIjH-OBI5Ay5iAUU1LxrBNAkSg~-s09BCTee1CttMRdGzW4aKLmvIF-soS~yALl8IrXVUxqdFjBlToZ0YxnEXFpcwlhtS-wP6b0Bu1iQ7hDQqp92fnpSsPuC5QPpXQA5X0go4c01v-pKoUhZ1ttJmY66WwTkS2uWUp4rhVAHGuXPSZAKdxj-eeg3jfGqCM-DGUUx~8YTs56hncpyCzDQ__&amp;Key-Pair-Id=K3H8X2ML80PLF9" length="30000000" type="video/mp4"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>The Weeks Podcast Weekend - Sunday 6 December</title>
       <description>Weekend feel-good edition: Ryan Cornelius home from Dubai for Christmas after eighteen years, the world's largest wildlife crossing opens over L.A.'s 101 freeway, 410 rope bridges for Costa Rica's sloths, and England, Ireland and first-timers Iceland qualify for the Women's World Cup.</description>
