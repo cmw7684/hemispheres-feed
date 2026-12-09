@@ -6,13 +6,23 @@
     <atom:link href="https://cmw7684.github.io/hemispheres-feed/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily two-host news briefing for Christy, with a word of the day.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 06:40:36 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:28:28 +0000</lastBuildDate>
     <itunes:author>The Weeks Podcast</itunes:author>
     <itunes:image href="https://cmw7684.github.io/hemispheres-feed/cover-weeks.jpg"/>
     <image><url>https://cmw7684.github.io/hemispheres-feed/cover-weeks.jpg</url><title>The Weeks Podcast</title><link>https://cmw7684.github.io/hemispheres-feed/</link></image>
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>The Weeks Podcast - Wednesday 9 December</title>
+      <description>The Fed's expected rate rise and what it means for Britain, new US sanctions on Iran and a Qatari tanker hit, Tesla and SpaceX call off their merger, universities at risk of going bust, a BBC AI-safety investigation, Wero arrives at Adyen's checkout, an AI productivity trial, and NASA's Roman telescope's first images. Word of the Day: equivocate.</description>
+      <itunes:summary>The Fed's expected rate rise and what it means for Britain, new US sanctions on Iran and a Qatari tanker hit, Tesla and SpaceX call off their merger, universities at risk of going bust, a BBC AI-safety investigation, Wero arrives at Adyen's checkout, an AI productivity trial, and NASA's Roman telescope's first images. Word of the Day: equivocate.</itunes:summary>
+      <pubDate>Wed, 09 Dec 2026 06:28:28 +0000</pubDate>
+      <guid isPermaLink="false">weeks-ea47b5ad83bd779f</guid>
+      <enclosure url="https://files2.heygen.ai/aws_pacific/avatar_tmp/b1c0009dff744405a782fe117f22ccf0/6c57108fa40f54c99f72f84955cd1f20.mp4?Expires=1797465600&amp;Signature=DlK5pCLouPgN~elNhG2MlRyUfXP70wzgVMRVpi6dZwksmgB56vmExjCcDqqI9jEYdc7dRFqvwG0t~Ms3l2XxmXf0zqh0EJELY~-0-aXR1mW4RJwpH2APGL6EdhzOG7dmJIo8iFe8QKsggwbWFfvVJMvgrxDnfbnYxwkAI1S~Y2go5wMzE50ROWiKvG-~WwXfbAeZ7v-IAlqNaPLqdp4MWIBtWgaY-QzoXAkzZZ6tdkXI5Rv~T5CJx8A3S4fQMiRouanLjorYwZ766Lym90qwoGkiLvsXBuBaGJGM6uUp2PKze4Ki4L7iYmEzgoU10ikJbKzxGmTDGYVbGShF3ZSkDA__&amp;Key-Pair-Id=K3H8X2ML80PLF9" length="30000000" type="video/mp4"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>The Weeks Podcast - Tuesday 8 December</title>
       <description>The UK-EU European Partnership Bill clears the Commons (deep dive); tanker mine claims in Hormuz; Eisenkot's bid to replace Netanyahu; a surprise US jobs fall ahead of the Fed; the Palace of Westminster repair bill; AI shopping agents at Cyber Week; OpenAI's Poincare claim; and a comeback for the world's rarest songbird. Word of the Day: rapprochement</description>
