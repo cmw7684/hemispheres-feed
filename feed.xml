@@ -6,13 +6,23 @@
     <atom:link href="https://cmw7684.github.io/hemispheres-feed/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily two-host news briefing for Christy, with a word of the day.</description>
     <language>en-gb</language>
-    <lastBuildDate>Thu, 10 Dec 2026 06:51:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 06:34:17 +0000</lastBuildDate>
     <itunes:author>The Weeks Podcast</itunes:author>
     <itunes:image href="https://cmw7684.github.io/hemispheres-feed/cover-weeks.jpg"/>
     <image><url>https://cmw7684.github.io/hemispheres-feed/cover-weeks.jpg</url><title>The Weeks Podcast</title><link>https://cmw7684.github.io/hemispheres-feed/</link></image>
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>The Weeks Podcast - Friday 11 December</title>
+      <description>Wall Street's AI-funding sell-off and Nscale's paused data centre (deep dive); Eisenkot sworn in as Israel's PM; US shutdown deadline; UK suspends Eritrean visitor visas; Met Office says 2027 likely hottest year; ClearToken becomes the UK's first new clearing house since 2014; Time names Dario Amodei Person of the Year; otters return across Wales. Plus this week's words recap. Word of the Day: bellwether.</description>
+      <itunes:summary>Wall Street's AI-funding sell-off and Nscale's paused data centre (deep dive); Eisenkot sworn in as Israel's PM; US shutdown deadline; UK suspends Eritrean visitor visas; Met Office says 2027 likely hottest year; ClearToken becomes the UK's first new clearing house since 2014; Time names Dario Amodei Person of the Year; otters return across Wales. Plus this week's words recap. Word of the Day: bellwether.</itunes:summary>
+      <pubDate>Fri, 11 Dec 2026 06:34:17 +0000</pubDate>
+      <guid isPermaLink="false">weeks-302782da256e047e</guid>
+      <enclosure url="https://files2.heygen.ai/aws_pacific/avatar_tmp/b1c0009dff744405a782fe117f22ccf0/b38a783735628d685ecf973823019513.mp4?Expires=1797638400&amp;Signature=Z5adtvCdqmHdDMXx7V-ELbFfgXwl8BRh0mOPbHi4Q5Wxp-vrbgOF3RjL8FbGMYkVofy56VtHorPNidYIVLTQK-FUMiyqGrxrsQSMfNSJe4zVysb1yHM44UERA6ZqipHXelOJKMGntcI7lFXS0qh5RxvXw~aM4w171I9oKnriwWM-rKH5XuaDbTQIZBzxbDBi63FPILkbvdJ4ui9RmCTM6F~2B8qTkwa8ZEtsQH7OhoGgqm0srK8D6PHmhIg55qX7J3Dd7Jylr0jOeOBCefWBW-eZ7rkHpwxaQHVuMDXwjwJY3C3rQIgJX7fgtnC3SNtbIsz0YuFkVTrl7L7B0sb9Qg__&amp;Key-Pair-Id=K3H8X2ML80PLF9" length="30000000" type="video/mp4"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>The Weeks Podcast - Thursday 10 December</title>
       <description>Israel's Knesset votes on Gadi Eisenkot's government; the Fed raises rates again; the UK's new cyber plan; a US shutdown deadline; oil. Plus the UK's tokenisation roadmap and stablecoin rule change, A.I.-found dwarf planet candidates, and the greening Sahel. Word of the Day: tenuous</description>
