@@ -6,13 +6,23 @@
     <atom:link href="https://cmw7684.github.io/hemispheres-feed/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily two-host news briefing for Christy, with a word of the day.</description>
     <language>en-gb</language>
-    <lastBuildDate>Fri, 11 Dec 2026 06:34:17 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 06:34:46 +0000</lastBuildDate>
     <itunes:author>The Weeks Podcast</itunes:author>
     <itunes:image href="https://cmw7684.github.io/hemispheres-feed/cover-weeks.jpg"/>
     <image><url>https://cmw7684.github.io/hemispheres-feed/cover-weeks.jpg</url><title>The Weeks Podcast</title><link>https://cmw7684.github.io/hemispheres-feed/</link></image>
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>The Weeks Podcast Weekend - Saturday 12 December</title>
+      <description>Weekend feel-good edition: Stonehenge opens for weddings for the first time, a cheeky squirrel wins the Comedy Wildlife Awards, the W.H.O. finds clean water and soap have saved 3.8 million lives, and The Dark Side of the Moon hits 1,000 weeks on the US chart. Plus: the podcast goes on holiday until Tuesday 29 December.</description>
+      <itunes:summary>Weekend feel-good edition: Stonehenge opens for weddings for the first time, a cheeky squirrel wins the Comedy Wildlife Awards, the W.H.O. finds clean water and soap have saved 3.8 million lives, and The Dark Side of the Moon hits 1,000 weeks on the US chart. Plus: the podcast goes on holiday until Tuesday 29 December.</itunes:summary>
+      <pubDate>Sat, 12 Dec 2026 06:34:46 +0000</pubDate>
+      <guid isPermaLink="false">weeks-fdcadd127be3eaaf</guid>
+      <enclosure url="https://files2.heygen.ai/aws_pacific/avatar_tmp/b1c0009dff744405a782fe117f22ccf0/12c7586c774140cc76d10d053704a20b.mp4?Expires=1797724800&amp;Signature=ZZuW0AYLyF1IEs6XqAjD9bRdS8yzi-P5Fr7vMHrFEWRpqOUJoKzkCKhafx8PoDWalvWp1jiVthM2zUkyvAzgaYJkNynjwkDT0GQ2cI-ME8TGycxPOp00zkhb4aakRTQI9cMcoCTyaVWMhJfyEnZO~f8v6P4zTaJvxPTNawy6n~b3RnCRhE9rPjfAyXYBfgqKt2RTMcyfTE-0LwcystzrPxRra~64f9I2F0ZLSaUKTMlHOMEV~QZM4I19B2cpQLgyVAdASLIFBIav0gpOmbdvokRFaw5LjhRF1AA~JJ4Z1oz-tykjOTAYeGBhIkKDy4bL9FCYwSGqRxZ7C8SQ2LLDKw__&amp;Key-Pair-Id=K3H8X2ML80PLF9" length="30000000" type="video/mp4"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>The Weeks Podcast - Friday 11 December</title>
       <description>Wall Street's AI-funding sell-off and Nscale's paused data centre (deep dive); Eisenkot sworn in as Israel's PM; US shutdown deadline; UK suspends Eritrean visitor visas; Met Office says 2027 likely hottest year; ClearToken becomes the UK's first new clearing house since 2014; Time names Dario Amodei Person of the Year; otters return across Wales. Plus this week's words recap. Word of the Day: bellwether.</description>
