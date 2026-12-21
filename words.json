@@ -38,5 +38,13 @@
     "pron": "BEL-weth-er",
     "definition": "Something that leads the way or shows which way a wider trend is heading.",
     "example": "Investors treat Nvidia as the bellwether for the whole A.I. boom, so its fall rattled everyone."
+  },
+  {
+    "date": "2026-12-21",
+    "word": "sanguine",
+    "pos": "adjective",
+    "pron": "SANG-gwin",
+    "definition": "Cheerfully confident that things will turn out well, especially when there is reason to worry.",
+    "example": "The finance director was surprisingly sanguine about the missed deadline, which made everyone else nervous."
   }
 ]
