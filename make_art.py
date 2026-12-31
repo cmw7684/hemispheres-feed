@@ -5,7 +5,7 @@
   python3 make_art.py word --date 2026-12-07 --word "ebullient" --pos "adjective" \
         --pron "ih-BUL-ee-uhnt" --definition "Cheerful and full of energy." \
         --example "She was ebullient after the good news."
-                                       -> words/2026-12-07.png and records it in words.json
+                                       -> words/2026-12-07.png (the Word of the Week card) and records it in words.json
   python3 make_art.py recap --date 2026-12-11
                                        -> words/recap-2026-12-11.png listing that Monday-to-Friday week's words
 """
@@ -103,7 +103,7 @@ def word_card(a):
     img = Image.new("RGB", (W, H), NAVY)
     d = ImageDraw.Draw(img)
     d.rectangle([50, 50, W - 50, H - 50], outline=GOLD, width=5)
-    centre(d, W, 110, "WORD OF THE DAY", f(SANS_B, 54), GOLD)
+    centre(d, W, 110, "WORD OF THE WEEK", f(SANS_B, 54), GOLD)
     size = 190
     while d.textlength(a.word, font=f(SERIF_B, size)) > W - 260 and size > 80:
         size -= 6
