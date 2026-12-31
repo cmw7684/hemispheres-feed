@@ -6,13 +6,23 @@
     <atom:link href="https://cmw7684.github.io/hemispheres-feed/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily two-host news briefing for Christy, with a word of the day.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 30 Dec 2026 06:31:05 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:33:32 +0000</lastBuildDate>
     <itunes:author>The Weeks Podcast</itunes:author>
     <itunes:image href="https://cmw7684.github.io/hemispheres-feed/cover-weeks.jpg"/>
     <image><url>https://cmw7684.github.io/hemispheres-feed/cover-weeks.jpg</url><title>The Weeks Podcast</title><link>https://cmw7684.github.io/hemispheres-feed/</link></image>
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>The Weeks Podcast - Thursday 31 December</title>
+      <description>Energy price cap rises 26% tomorrow: a deep dive; Ukraine's New Year truce; Cuba latest; cold alert and Storm Eric; New Year Honours; Stripe's Bridge wins OCC trust bank approval; AI CEOs to testify to Congress; Curiosity's Mars record. Word of the Day: onerous</description>
+      <itunes:summary>Energy price cap rises 26% tomorrow: a deep dive; Ukraine's New Year truce; Cuba latest; cold alert and Storm Eric; New Year Honours; Stripe's Bridge wins OCC trust bank approval; AI CEOs to testify to Congress; Curiosity's Mars record. Word of the Day: onerous</itunes:summary>
+      <pubDate>Thu, 31 Dec 2026 06:33:32 +0000</pubDate>
+      <guid isPermaLink="false">weeks-5374fa68e31557ce</guid>
+      <enclosure url="https://files2.heygen.ai/aws_pacific/avatar_tmp/b1c0009dff744405a782fe117f22ccf0/1bc8c793c1d5d5a3dd1244b050545158.mp4?Expires=1799366400&amp;Signature=J2uqWIiNNwCrl1LghVPjIGhqoF6Yrg7RlV22rDmiMO-QpMTeQ5CGwSCJm7a7OY5FchtgaM8Hm6-nVZLt6amFDStFVKlM2HettieVBxeBtLgQmb4F09y4zUe~SfueVnQ-3DhaeF9QjxI0lsJHV3WdIcuYsosVQnasNhySBJz6EqhcbfC7o078opw5osHrbT55fLXKk55nc66d2ACwVTGTCd3jAKcaGqIznp3f4W4kVAFzqcGTW4QWmZnlhMGvHIBWx32nXUWHDw1uB9b-NZIaYu7PaVpaTzcbGQWxdF3BY7SedoPb0ETPUCMC2cciZEbhNRGP5Zd1-8hh9Ze0F2MqhA__&amp;Key-Pair-Id=K3H8X2ML80PLF9" length="30000000" type="video/mp4"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>The Weeks Podcast - Wednesday 30 December</title>
       <description>Ukraine's New Year truce: strikes on Kyiv, three holiday pauses and the road to Abu Dhabi. Plus the UN row over Cuba, the Pentagon's China report, Channel crossings at a six-year low, record holiday card spending, Revolut and Monzo top the Ombudsman's fraud complaints, AI researchers' sworn safety claims, and a jaguar called Seis. Word of the Day: corroborate</description>
