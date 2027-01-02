@@ -6,13 +6,23 @@
     <atom:link href="https://cmw7684.github.io/hemispheres-feed/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily two-host news briefing for Christy, with a word of the day.</description>
     <language>en-gb</language>
-    <lastBuildDate>Fri, 01 Jan 2027 06:30:29 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:40:01 +0000</lastBuildDate>
     <itunes:author>The Weeks Podcast</itunes:author>
     <itunes:image href="https://cmw7684.github.io/hemispheres-feed/cover-weeks.jpg"/>
     <image><url>https://cmw7684.github.io/hemispheres-feed/cover-weeks.jpg</url><title>The Weeks Podcast</title><link>https://cmw7684.github.io/hemispheres-feed/</link></image>
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>The Weeks Podcast Weekend - Saturday 2 January</title>
+      <description>A calm explainer on the renewed US-Israeli strikes on Iran, then the good stuff: wildcat kittens born in the English countryside for the first time in over a century, a school's mini sailboat that drifted to Cornwall, and a study showing trees absorb about 25% more carbon than a century ago.</description>
+      <itunes:summary>A calm explainer on the renewed US-Israeli strikes on Iran, then the good stuff: wildcat kittens born in the English countryside for the first time in over a century, a school's mini sailboat that drifted to Cornwall, and a study showing trees absorb about 25% more carbon than a century ago.</itunes:summary>
+      <pubDate>Sat, 02 Jan 2027 06:40:01 +0000</pubDate>
+      <guid isPermaLink="false">weeks-370bca6a54b0250d</guid>
+      <enclosure url="https://files2.heygen.ai/aws_pacific/avatar_tmp/b1c0009dff744405a782fe117f22ccf0/d59d50f4c331b67515489a54e356e02f.mp4?Expires=1799539200&amp;Signature=bVHhuuYatK9hqHpTHvKCDocdy16JVU~DmM8genjwc21DCDiC1ItHiShLOK8ruyAANO~0KEULs7mIw18I7jGU19N1KpRjzoY9l1bbx3qKRHJawwzroqwj9z7nxEfD9et8KcE3ziOZqPjVCxeHFzKH9MtPNleH7IS2AzdPs~nouP0ZT6T5ptIc6Anow722o6Tn15fxdSI-LoscNNKl76lP5NDnL9gbCgQvluA355Y0WEUG1E3i4BlzdwauMUfBm7bsIomC9EV8FIw2lmJHu9dLPMGJMU1I3IpMcnYIMyToe3bu3EvH~oHk8PQAQFKRkSMtIeyqHI5BhrDdHP6KD5OCEQ__&amp;Key-Pair-Id=K3H8X2ML80PLF9" length="30000000" type="video/mp4"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>The Weeks Podcast - Friday 1 January</title>
       <description>New unfair dismissal rules start today: a deep dive; Ukraine's New Year truce; Burnham's New Year message; Storm Eric; New Year celebrations under tight security; Standard Chartered glitch triggers record Hong Kong liquidity draw; US AI chip export law; LA wildlife bridge's first coyote. Word of the Week starts Monday (this week's recap: brinkmanship, corroborate, onerous)</description>
@@ -140,16 +150,6 @@
       <pubDate>Sat, 05 Dec 2026 17:45:00 +0000</pubDate>
       <guid isPermaLink="false">weeks-bc444602bc77899b</guid>
       <enclosure url="https://files2.heygen.ai/aws_pacific/avatar_tmp/b1c0009dff744405a782fe117f22ccf0/430905368bf0a1dd131965c7346caf26.mp4?Expires=1797096819&amp;Signature=USdRTVHBsZxO2xrQlENGRmP8aFB31EILXA~cREyizDh3wGONGqFr4yGOLbmVyaj8OeHLVmsMOozbw6xXQoE98TuboG4vPuvgKB1pUuiv-9F4cp0CCg4sDQVWr4rmQMy7RY89JUvU-f1go9aYzzqvjaB4Rltkt1yAndLF~jhXQVJqC9Ugvd7AdvqmQw6n8izNDAls-qxzwsST48GApw7HfHab0801gyuw~nHHXGxqT2GS1obLBfFl~8ldLsLaHkLoNfujpzqAm-vRhPzQVS4UkgAnVUKHh4Q~syy2DyZjNs4v7L-m64hBl-OVrkDH2hRAjRwus8dFQcA0FBiaOYnx9w__&amp;Key-Pair-Id=K3H8X2ML80PLF9" length="30000000" type="video/mp4"/>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Hemispheres - Full Test - Saturday 5 December</title>
-      <description>Test edition: Iran and the Strait of Hormuz, the DWP cyber attack, South Africa's coalition stand-off, an Oxford solar breakthrough, Nvidia in Congress, Bitcoin's slide, GTA 6's record launch, and On This Day.</description>
-      <itunes:summary>Test edition: Iran and the Strait of Hormuz, the DWP cyber attack, South Africa's coalition stand-off, an Oxford solar breakthrough, Nvidia in Congress, Bitcoin's slide, GTA 6's record launch, and On This Day.</itunes:summary>
-      <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
-      <guid isPermaLink="false">hemispheres-f8970c9e5daf2b79</guid>
-      <enclosure url="https://files2.heygen.ai/aws_pacific/avatar_tmp/b1c0009dff744405a782fe117f22ccf0/bf8910abc6aeb6dcc0a50e0f268781a6.mp4?Expires=1797065813&amp;Signature=GoJL2UY2FaVEJ9wfHbC3RFvRAUWzQ-06-j~nBOp1oH~vITIbmyMD9poTTEOeY1nSWfvy8lE0Dp8Nl6OMbhyiFNibBjb-0j9rn7za3a92Cnxlh7t1Hg3gYmHqkeWkNfJIPaYWjr3mhZHrrcvgRq5tO4f2rMrI2gBWyQg8bcnBlEmuqy4qJkEw94hkQU6iK~uY1b7FUfEQoRKK~ZzYG9phuWW6h44dRXYsRqfpC~s8NMs4vvVw47HlHHrp0oKebbwQnyZo6alxEfrpAKzSsqd3Ze9HIXHgKzv2HO1uVxAU1~3mpPHSxQkbFLOE0EJthbEoAiCcuX8FGjYlKFlhct473g__&amp;Key-Pair-Id=K3H8X2ML80PLF9" length="30000000" type="video/mp4"/>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
